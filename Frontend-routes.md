@@ -6,14 +6,14 @@
 ..*SignupForm
 .../users/:user_id/reviews
 
-..*UserReviewsIndex
-UserReviewsIndexItem
-/businesses
-
-..*BusinessesIndex
-BusinessIndexItem
+..*BusinessesIdx
+BusinessIdxItem
 Map
 .../businesses/:id
+
+..*UserReviewsIdx
+UserReviewsIdxItem
+/businesses
 
 ..*BusinessComponent
 .../businesses/:businessId/reviews/new
