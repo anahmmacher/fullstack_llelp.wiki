@@ -1,26 +1,27 @@
-..*/login
+  *Login
+  /login
 
-..*LoginForm
-.../signup
+  *LoginForm
+  /signup
 
-..*SignupForm
-.../users/:user_id/reviews
+  *SignupForm
+  /users/:user_id/reviews
 
-..*BusinessesIdx
+  *BusinessesIdx
 BusinessIdxItem
-.../businesses/:id
+  /businesses/:id
 
-..*UserReviewsIdx
+  *UserReviewsIdx
 UserReviewsIdxItem
-/businesses
+  /businesses
 
-..*BusinessComponent
-.../businesses/:businessId/reviews/new
+  *BusinessComponent
+  /businesses/:businessId/reviews/new
 
-..*ReviewForm
-.../reviews/:reviewId
+  *ReviewForm
+  /reviews/:reviewId
 
-..*ShowReviewForm
-.../reviews/:reviewId/edit
+  *ShowReviewForm
+  /reviews/:reviewId/edit
 
-..*EditReviewForm
+  *EditReviewForm
