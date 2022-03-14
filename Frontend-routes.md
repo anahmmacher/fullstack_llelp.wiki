@@ -8,7 +8,6 @@
 
 ..*BusinessesIdx
 BusinessIdxItem
-Map
 .../businesses/:id
 
 ..*UserReviewsIdx
