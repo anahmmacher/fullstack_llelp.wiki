@@ -7,22 +7,19 @@
                 id: 1,
                 first_name: "Karen",
                 last_name: "Smith",
-                email: "asymmetrial_bob@gmail.com",
-                review_ids: [1, 2]
+                email: "asymmetrial_bob@gmail.com"
             },
             2: {
                 id: 2,
                 first_name: "Al",
                 last_name: "Beebach",
                 email: "not_a_robot@gmail.com",
-                review_ids: [3]
             },
             3: {
                 id: 3,
                 first_name: "Ann",
                 last_name: "Hiro",
                 email: "so_brave@email.com",
-		    review_ids: [4, 5]
             },
         },
         businesses: {
