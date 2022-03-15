@@ -3,9 +3,13 @@ Welcome to the fullstack_llelp wiki!
 
 ## LLelp Live
 
-* Frontend Routes
+* [Backend Routes](https://github.com/anahmmacher/fullstack_llelp/wiki/Backend-Routes)
 
-* MVP list
+* [Frontend Routes](https://github.com/anahmmacher/fullstack_llelp/wiki/Frontend-Routes)
 
-* Sample State
+* [MVP list](https://github.com/anahmmacher/fullstack_llelp/wiki/MVP-list)
+
+* [Sample State](https://github.com/anahmmacher/fullstack_llelp/wiki/Sample-state)
+
+* [Schema](https://github.com/anahmmacher/fullstack_llelp/wiki/Schema)
 
