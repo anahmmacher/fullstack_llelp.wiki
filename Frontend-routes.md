@@ -1,27 +1,27 @@
-  *Login
+  * Login
   /login
 
-  *LoginForm
+  * LoginForm
   /signup
 
-  *SignupForm
+  * SignupForm
   /users/:user_id/reviews
 
-  *BusinessesIdx
+  * BusinessesIdx
 BusinessIdxItem
   /businesses/:id
 
-  *UserReviewsIdx
+  * UserReviewsIdx
 UserReviewsIdxItem
   /businesses
 
-  *BusinessComponent
+  * BusinessComponent
   /businesses/:businessId/reviews/new
 
-  *ReviewForm
+  * ReviewForm
   /reviews/:reviewId
 
-  *ShowReviewForm
+  * ShowReviewForm
   /reviews/:reviewId/edit
 
-  *EditReviewForm
+  * EditReviewForm
