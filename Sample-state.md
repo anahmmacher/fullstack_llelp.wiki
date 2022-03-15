@@ -36,7 +36,6 @@
                 zip_code: 00000,
                 phone_number: 0123456789,
                 website: "www.pizzarriba.com",
-                review_ids: [1, 3, 4]
             },
             2: {
                 id: 2,
@@ -48,7 +47,6 @@
                 zip_code: 00000,
                 phone_number: 9876543210,
                 website: "www.formerlychucks.com",
-                review_ids: [2, 5]
             }
         },
         reviews: {
