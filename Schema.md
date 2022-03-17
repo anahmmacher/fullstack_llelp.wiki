@@ -22,7 +22,7 @@
 |`city`|string|not null|
 |`state`|string|not null|
 |`lat`|decimal|not null|
-|'lng'|decimal|not null|
+|`lng`|decimal|not null|
 |`phone`|string|not null|
 |`website`|string| |
 |`category`|string|not null|
