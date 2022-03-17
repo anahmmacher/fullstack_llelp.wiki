@@ -1,7 +1,7 @@
 Welcome to the fullstack_llelp wiki!
 
 
-## LLelp Live
+## [LLelp Live](https://yelp.com/)
 
 * [Backend Routes](https://github.com/anahmmacher/fullstack_llelp/wiki/Backend-Routes)
 
